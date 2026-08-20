@@ -4,7 +4,7 @@ The majority of my Python work is proprietary. However, this repository showcase
 Note that no installation instructions or example input files are provided for this repository, as it is only meant as an online showcase.
 
 ## Underwater Pulse Analyser
-A Streamlit tool for detecting impulsive events underwater within large `.wav` file sets and visualising the relevant data. Originally developed to assist with hydrophone data analysis, and independently reimplemented after it became obsolete. Could be adjusted for airborne sound. There are eight tests included in `test_data_tool.py` which validate functions used by the tool. The following screenshots are based on two sets of hand-generated synthetic data for demonstration purposes. The first set spells my name in the pulse timeline, while the second has realistic values!
+A Streamlit tool for detecting impulsive events underwater within large `.wav` file sets and visualising the relevant data. Originally developed to assist with hydrophone data analysis, and independently reimplemented after it became obsolete. Could be adjusted for airborne sound. There are tests included in `test_data_tool.py` which validate functions used by the tool. The following screenshots are based on two sets of hand-generated synthetic data for demonstration purposes. The first set spells my name in the pulse timeline, while the second has realistic values!
 
 <p align="center">
   <img src="underwater-pulse-analyser/screenshot_1.png" width="820" alt="Main interface of the Underwater Pulse Analyser, with hydrophone configuration, summary metrics, and the pulse timeline">
