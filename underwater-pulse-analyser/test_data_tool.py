@@ -73,3 +73,11 @@ def test_freq_weight_gain_is_flat_in_band_and_rolls_off_outside():
     assert gain_dB[1] == pytest.approx(0.0, abs=0.5)
     assert gain_dB[0] < -15
     assert gain_dB[2] < -15
+
+def test_freq_weight_gain_peaks_at_zero_db_for_every_group():
+    freqs = np.logspace(1, 6, 100001)
+
+    for group, params in data_tool.FREQ_WEIGHTS.items():
+        peak_dB = np.max(10 * np.log10(data_tool.freq_weight_gain(freqs, *params)))
+
+        assert peak_dB == pytest.approx(0.0, abs=0.01), group
