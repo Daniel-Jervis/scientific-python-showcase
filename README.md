@@ -1,4 +1,6 @@
 # Scientific Python Showcase
+![Tests](https://github.com/Daniel-Jervis/scientific-python-showcase/actions/workflows/tests.yml/badge.svg)
+
 The majority of my Python work is proprietary. However, this repository showcases two Python tools developed over my professional and academic career. I have chosen work from early in my Python journey alongside a project written four years later to demonstrate the improvement in code quality.
 
 Note that no installation instructions or example input files are provided for this repository, as it is only meant as an online showcase.
